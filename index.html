@@ -1,128 +1,263 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry Tools LLC | Heavy-Duty Industrial Material & Hardware Blueprint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #0d1527; color: #f1f5f9; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .font-brutal { font-family: 'Barlow Condensed', sans-serif; }
+        
+        /* 2026 Neo-Industrial Blueprint Colors */
+        .text-neon-yellow { color: #e7ff00; }
+        .bg-neon-yellow { background-color: #e7ff00; }
+        .border-neon-yellow { border-color: #e7ff00; }
+        
+        /* Blueprint Blueprint Grid Lines */
+        .blueprint-grid {
+            background-image: linear-gradient(rgba(231, 255, 0, 0.015) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(231, 255, 0, 0.015) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        
+        /* Structural Kinetic Reveals */
+        .reveal { transition: all 1.2s cubic-bezier(0.19, 1, 0.22, 1); opacity: 0; transform: translateY(60px) skewY(1deg); }
+        .reveal.active { opacity: 1; transform: translateY(0) skewY(0deg); }
+        
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0d1527; }
+        ::-webkit-scrollbar-thumb { background: #e7ff00; }
+
+        .btn-brutal {
+            transition: all 0.3s steps(4);
+            border: 2px solid #e7ff00;
+        }
+        .btn-brutal:hover {
+            background-color: #e7ff00;
+            color: #0d1527;
+            transform: translate(-4px, -4px);
+            box-shadow: 4px 4px 0px #ffffff;
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased blueprint-grid">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <!-- Heavy Industrial Structural Frame Line -->
+    <div class="fixed top-0 left-6 md:left-24 w-[2px] h-full bg-white/5 pointer-events-none z-0"></div>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <!-- Monolithic Navigation Hub -->
+    <nav class="fixed w-full z-50 py-6 px-6 md:px-24 bg-[#0d1527]/90 backdrop-blur-md border-b-2 border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-brutal font-black text-2xl md:text-4xl tracking-tight uppercase">
+                INDUSTRY <span class="text-neon-yellow">TOOLS</span> <span class="text-xs font-sans text-white/30 tracking-widest font-normal">LLC</span>
+            </div>
+            <div class="hidden lg:flex items-center space-x-12 font-bold text-[11px] tracking-widest uppercase text-white/60">
+                <a href="#inventory-stream" class="hover:text-neon-yellow transition">01 // HEAVY_GRID</a>
+                <a href="#station-log" class="hover:text-neon-yellow transition">02 // VERIFIED_REGISTRY</a>
+                <a href="#routing-terminal" class="hover:text-neon-yellow transition">03 // INTAKE_NODE</a>
+            </div>
+        </div>
+    </nav>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+    <!-- Stage 1: The Blueprint Monolith Gateway (Hero Component) -->
+    <section class="min-h-screen flex items-center relative px-6 md:px-24 z-10 pt-24">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-16 items-center w-full">
+            <div class="lg:col-span-7">
+                <div class="inline-flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-1.5 mb-8">
+                    <span class="w-2 h-2 bg-neon-yellow rounded-none"></span>
+                    <span class="font-mono text-[10px] tracking-widest text-white/80 uppercase">STATION CAPACITY SECURITY MATRIX // 2026</span>
+                </div>
+                <h1 class="text-6xl md:text-9xl font-brutal font-black text-white leading-[0.85] uppercase tracking-tighter mb-8">
+                    FORGED FORCE. <br><span class="text-neon-yellow">INDUSTRIAL</span><br>SUPPLY line.
+                </h1>
+                <p class="text-slate-400 text-base md:text-lg max-w-xl leading-relaxed mb-12 font-light">
+                    Industry Tools LLC commands heavy infrastructure distribution, supplying verified building aggregates, premium hardware installations, and dynamic landscaping materials for high-scale enterprise development.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#inventory-stream" class="text-neon-yellow font-bold text-xs tracking-widest uppercase px-10 py-5 btn-brutal text-center">
+                        Initialize Inventory Scan ↓
+                    </a>
+                    <a href="tel:14642842801" class="bg-white/5 text-white border border-white/10 font-bold text-xs px-8 py-5 hover:bg-neon-yellow hover:text-0d1527 transition duration-300 text-center flex items-center justify-center gap-2">
+                        +1 (464) 284-2801
+                    </a>
+                </div>
+            </div>
+            
+            <!-- High Density Industrial Blueprint Image Node -->
+            <div class="lg:col-span-5 relative h-[50vh] lg:h-[70vh] w-full bg-white/5 p-3 border-2 border-white/10">
+                <div class="w-full h-full relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover filter contrast-125 brightness-75 grayscale hover:grayscale-0 transition duration-700" alt="Heavy Metal Hardware and Industrial Tool Components Portfolio">
+                </div>
+                <div class="absolute top-6 right-6 font-mono text-[9px] bg-neon-yellow text-0d1527 px-3 py-1 uppercase font-bold tracking-widest">// ENGINE_SYS_2026</div>
+            </div>
+        </div>
+    </section>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+    <!-- Stage 2: Verified Corporate Hub Disclosures (Deep Scroll 1) -->
+    <section id="station-log" class="py-48 px-6 md:px-24 bg-black/20 border-y-2 border-white/5 relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-4 reveal">
+                <span class="text-neon-yellow font-mono tracking-widest text-xs block mb-3">// ARCHIVAL RETRIEVAL DETAILED</span>
+                <h2 class="text-3xl md:text-5xl font-brutal font-black text-white uppercase tracking-tight">
+                    THE CORPORATE LEDGER
+                </h2>
+            </div>
+            <div class="lg:col-span-8 reveal text-slate-400 text-base md:text-lg space-y-6 leading-relaxed font-light">
+                <p>
+                    Strictly cataloged within the institutional asset directories documented inside **image_ea40a8.jpg**, Industry Tools LLC operates under professional governance as an accredited distributor of raw building components, structural hardware apparatus, and mechanical trade devices.
+                </p>
+                <p>
+                    The enterprise coordinates massive material allocations, heavy resource supply grids, and hardware procurement channels directly from its authenticated geographic hub:
+                </p>
+                <div class="p-8 border-l-4 border-neon-yellow bg-white/[0.02] max-w-3xl mt-10">
+                    <p class="text-white/30 font-mono text-[9px] uppercase tracking-wider mb-2">// SECURITY STAMP LOCATION NODE:</p>
+                    <p class="text-xl md:text-2xl font-black tracking-tight text-white font-brutal uppercase">1190 Lockhaven Dr NE Keizer, OR, 97303-3644, United States</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
-    </div>
-  </section>
+    <!-- Stage 3: Extreme Photographic Density Matrix Layout (Deep Scroll 2) -->
+    <section id="inventory-stream" class="py-48 px-6 md:px-24">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-32 text-left reveal">
+                <span class="text-neon-yellow font-mono uppercase tracking-widest text-xs block mb-2">// CAPACITY INDEX DISTRIBUTION</span>
+                <h2 class="text-4xl md:text-7xl font-brutal font-black text-white uppercase tracking-tight">MATERIAL ARSENAL</h2>
+                <p class="text-slate-500 max-w-md mt-4 font-light">High-density visual layout showcasing heavy manufacturing implements, tool provisions, and systemic hardware networks.</p>
+            </div>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
+            <!-- Massive 4-Photo Showcase Grid with Heavy Border Accents -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Heavy Photo Node 1 -->
+                <div class="reveal flex flex-col justify-between group border border-white/10 p-3 bg-white/[0.01]">
+                    <div class="overflow-hidden mb-6 h-[480px] bg-slate-900 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1534224039826-c7a0dea0e66a?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-90 contrast-115 transition duration-500 group-hover:scale-105" alt="Bulk Building Materials and Raw Industrial Foundations">
+                    </div>
+                    <div>
+                        <span class="text-neon-yellow font-mono text-xs block mb-1">01 // RAW COMPONENT</span>
+                        <h3 class="text-2xl font-brutal font-black text-white uppercase tracking-tight">Building Materials</h3>
+                    </div>
+                </div>
 
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+                <!-- Heavy Photo Node 2 -->
+                <div class="reveal flex flex-col justify-between group border border-white/10 p-3 bg-white/[0.01] md:translate-y-12">
+                    <div class="overflow-hidden mb-6 h-[480px] bg-slate-900 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1581092162384-8987c1796715?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-90 contrast-115 transition duration-500 group-hover:scale-105" alt="Industrial Hardware Accessories and Technical Heavy Tools">
+                    </div>
+                    <div>
+                        <span class="text-white font-mono text-xs block mb-1">02 // FORGED TOOLS</span>
+                        <h3 class="text-2xl font-brutal font-black text-white uppercase tracking-tight">Hardware Distribution</h3>
+                    </div>
+                </div>
 
+                <!-- Heavy Photo Node 3 -->
+                <div class="reveal flex flex-col justify-between group border border-white/10 p-3 bg-white/[0.01] lg:translate-y-6">
+                    <div class="overflow-hidden mb-6 h-[480px] bg-slate-900 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1416339698674-4f118da3388d?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-90 contrast-115 transition duration-500 group-hover:scale-105" alt="Garden Equipment Tools and Environmental Maintenance Layout">
+                    </div>
+                    <div>
+                        <span class="text-neon-yellow font-mono text-xs block mb-1">03 // OUTDOOR MACHINERY</span>
+                        <h3 class="text-2xl font-brutal font-black text-white uppercase tracking-tight">Garden & Landscape</h3>
+                    </div>
+                </div>
+
+                <!-- Heavy Photo Node 4 -->
+                <div class="reveal flex flex-col justify-between group border border-white/10 p-3 bg-white/[0.01] lg:translate-y-16">
+                    <div class="overflow-hidden mb-6 h-[480px] bg-slate-900 border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615fd?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-90 contrast-115 transition duration-500 group-hover:scale-105" alt="Corporate Retail Hardware Storage and Inventory Framework">
+                    </div>
+                    <div>
+                        <span class="text-white font-mono text-xs block mb-1">04 // FULFILLMENT NETWORK</span>
+                        <h3 class="text-2xl font-brutal font-black text-white uppercase tracking-tight">Hardware Store Matrix</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 4: Brutalist Industrial Manifesto Billboard (Deep Scroll 3) -->
+    <section class="py-48 bg-white text-0d1527 w-full my-24 border-y-4 border-neon-yellow">
+        <div class="max-w-6xl mx-auto px-6 reveal text-center">
+            <span class="text-0d1527/60 font-mono text-xs tracking-[0.4em] uppercase block mb-6">// DURABILITY MAXIMUM PACKET</span>
+            <h3 class="text-4xl md:text-7xl font-brutal font-black uppercase tracking-tighter leading-[0.9]">
+                "WE SECURE THE SYSTEMIC LINK BETWEEN STRUCTURAL MATERIAL DEPLOYMENT AND RAW ARCHITECTURAL ENDURANCE."
+            </h3>
+        </div>
+    </section>
+
+    <!-- Stage 5: Secondary Density Photographic Archive (Deep Scroll 4) -->
+    <section class="py-44 px-6 md:px-24 bg-black/10 border-t-2 border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-5 reveal">
+                    <span class="text-neon-yellow font-mono text-xs block mb-2">// RESOURCE STACK</span>
+                    <h2 class="text-3xl md:text-5xl font-brutal font-black text-white uppercase tracking-tight mb-6">INTELLIGENT SUPPLY DOMAINS</h2>
+                    <p class="text-slate-400 leading-relaxed font-light mb-8">
+                        Our technical channels seamlessly link massive bulk trade centers, heavy commercial operations, and multi-state hardware distributions to reinforce heavy construction integrity across all regions.
+                    </p>
+                    <div class="border-t-2 border-neon-yellow pt-6">
+                        <span class="font-brutal font-black text-2xl text-white uppercase tracking-wider">STRUCTURAL ASSURANCE FIXED</span>
+                    </div>
+                </div>
+                
+                <!-- Additional Large High Density Photos for Domain Integration -->
+                <div class="lg:col-span-7 grid grid-cols-2 gap-6">
+                    <div class="h-96 overflow-hidden border-2 border-white/10 shadow-xl reveal">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-75 contrast-120" alt="Advanced Engineering Infrastructure Layout Representation">
+                    </div>
+                    <div class="h-96 overflow-hidden border-2 border-white/10 shadow-xl reveal translate-y-8">
+                        <img src="https://images.unsplash.com/photo-1513828583835-c527ebc5003e?q=80&w=500&auto=format&fit=crop" class="w-full h-full object-cover filter brightness-75 contrast-120" alt="Raw Heavy Industrial Steel and Metal Hardware Components">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 6: Heavy Core Intake Terminal Footer (Deep Scroll 5) -->
+    <footer id="routing-terminal" class="py-32 px-6 md:px-24 bg-black text-white relative z-10 border-t-4 border-neon-yellow">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-6xl md:text-9xl font-brutal font-black mb-12 tracking-tighter uppercase text-white">ACCESS.</h2>
+                <div class="space-y-12">
+                    <div>
+                        <span class="text-slate-500 font-mono text-[9px] tracking-widest block mb-2 uppercase">// MASSIVE INTAKE ROUTER</span>
+                        <a href="mailto:contact@industrytoolsllc.com" class="text-xl md:text-3xl font-brutal font-black text-neon-yellow hover:text-white transition tracking-wide break-all">contact@industrytoolsllc.com</a>
+                    </div>
+                    <div>
+                        <span class="text-slate-500 font-mono text-[9px] tracking-widest block mb-2 uppercase">// LIVE SECURE VOICE LINE</span>
+                        <a href="tel:14642842801" class="text-xl md:text-3xl font-brutal font-black text-white hover:text-neon-yellow transition tracking-wide">+1 (464) 284-2801</a>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:text-right flex flex-col justify-end items-start lg:items-end mt-12 lg:mt-0">
+                <span class="text-slate-500 font-mono text-[9px] tracking-widest block mb-2 uppercase">// PHYSICAL TERMINAL JUNCTION</span>
+                <p class="text-2xl text-slate-400 font-brutal tracking-tight uppercase leading-none">
+                    1190 Lockhaven Dr NE Keizer<br>
+                    OR, 97303-3644<br>
+                    United States
+                </p>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto mt-28 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between text-[9px] text-slate-500 uppercase tracking-widest font-bold">
+            <p>&copy;  INDUSTRY TOOLS LLC. MECHANICAL INFRASTRUCTURE POWERED.</p>
+            <p>KEIZER HARDWARE COMPONENT // USA</p>
+        </div>
+    </footer>
+
+    <!-- Intersection Observer Script for Smooth Fluid Transitions -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.02 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
